@@ -1,0 +1,1 @@
+def triangle_validator(side_a: float, side_b: float, side_c: float) -> bool:
